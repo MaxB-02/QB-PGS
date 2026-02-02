@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ashlar Q-B Exporter Privacy Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <main>
+      <h1>Ashlar Q-B Exporter Privacy Policy</h1>
+      <h2>Data collected</h2>
+      <p>
+        We only request Balance Sheet and Profit &amp; Loss reports from QuickBooks
+        Online through the <code>com.intuit.quickbooks.accounting</code> OAuth scope.
+      </p>
+      <h2>Purpose</h2>
+      <p>
+        The data is used to generate Excel exports that get pushed into the
+        shared Google Sheet designated by the customer for reporting.
+      </p>
+      <h2>Retention &amp; Security</h2>
+      <p>
+        Exported Excel files and OAuth tokens remain stored locally on this
+        machine (brief retention). Tokens live in <code>quickbooks_tokens.json</code>
+        and are only used by the exporter; we never transmit your QuickBooks
+        password. If you revoke access inside QuickBooks, the exporter stops
+        until you reauthorize.
+      </p>
+      <h2>Contact &amp; Revocation</h2>
+      <p>
+        To remove access, delete the stored tokens and revoke the app from the
+        QuickBooks Online Business Settings. Email
+        <a href="mailto:support@example.com">support@example.com</a> with questions.
+      </p>
+    </main>
+  </body>
+</html>
